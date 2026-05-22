@@ -1,8 +1,5 @@
 > PenPal is a full-stack MERN blog platform where users can read articles, authors can write and manage their content, and admins can oversee the entire platform.
 
- *Frontend (Vercel):*https://mern-assignments-emt9.vercel.app
- *Backend API (Render):*https://mern-assignments-1-dih8.onrender.com
-
 ## About the App
 
 PenPal is a multi-role blogging platform built with the MERN stack. It supports three types of users:
